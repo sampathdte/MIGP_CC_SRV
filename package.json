@@ -1,0 +1,27 @@
+{
+  "name": "cc-soap-odata-proxy",
+  "version": "1.0.0",
+  "description": "SAP CAP microservice proxy: CC SOAP -> JSON/OData",
+  "private": true,
+  "scripts": {
+    "start": "cds-serve",
+    "watch": "cds watch",
+    "lint": "node ./scripts/validate-config.mjs",
+    "build": "mbt build",
+    "deploy": "cf deploy mta_archives/cc-soap-odata-proxy_1.0.0.mtar"
+  },
+  "dependencies": {
+    "@sap-cloud-sdk/core": "^1.54.2",
+    "@sap/cds": "^8.6.0",
+    "@sap/xsenv": "^4.0.0",
+    "@sap/xssec": "^4.0.0",
+    "@xmldom/xmldom": "^0.8.11",
+    "axios": "^1.7.9",
+    "express": "^4.22.1",
+    "fast-xml-parser": "^4.4.1",
+    "xmlbuilder2": "^3.1.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,3151 @@
+{
+    "@odata.context": "$metadata#Catalog_MappingTableFind_Test",
+    "value": [
+        {
+            "status": "return",
+            "mappingTable": [
+                {
+                    "id": "0050569276821EEB978AB47499730FA9",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEB978AB66918E0EFA9",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "357B40318862F40FE5A5BFB37E7ADD00"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEB978AB745B2E92FA9",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "72737B1257E50D00849C833E8965F70B"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEA9D8CB47C04FBDF84",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9D8CB754C8A2DF86",
+                            "start": "2019-04-01T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "52DA0EB5BDE4F7B61044D9A03B2C318C"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 30.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9D8CB95A39F31F88",
+                            "start": "2019-04-01T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "363717BFB813AA988103FA16ED66390C"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 30.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEBA4C4F82506B00EF4",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEBA4C516E0E06FAF2D",
+                            "start": "2021-03-31T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "7DADB733454EDAA176E116F0E63CE97C"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 2.5
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEBA4C51AE1064DCF30",
+                            "start": "2021-03-31T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "B3161FAA9075E041C06F74D9A6F5248E"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 2.5
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDB86D7CA975DED1171",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EDB86D7CFB7CFC5F175",
+                        "start": "1900-01-01T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "45F79108949E947DDFBCEDFE76EC4620"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 4
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEA9B9DA41F039595A1",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9B9DA7D6C25BB5A3",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "3A689ECDC4D39D46B619DFF65FE7EBB2"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 4.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9B9DA96E9DD9D5A3",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "1CA9D4F42ED7E3187370C78576857C9E"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 4.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDB86D7E3C1C6CBD195",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EDB86D7E82B404FB197",
+                        "start": "1990-01-01T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "092C9B77AA79F9B7F7C3438B6463F4FB"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 8
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEB978AD75DDFDDCFEA",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEB978AD968740E8FEA",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "0EE38921174954E78881EC56412F3C15"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEB978ADA726761CFEA",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "CBB3AA2E6B7C0F75D1A6E54B00D967AC"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEBA4C6B51916C65196",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEBA4C6BC361BE8519A",
+                            "start": "2021-03-31T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "258CEB593D5A637802CF459C1A216FCD"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 6
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEBA4C6C097D3F4D1AE",
+                            "start": "2021-03-31T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "141E8821C4F501C768416FB5BCE7DBD2"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 9
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEA9B9EFF9B0A901766",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9B9F03E13ADE1771",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "8C2B19E8292C1954B2F77CA02BD5C6E5"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 18.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9B9F05F422A79771",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "05C5BAFA3F9C829C9D62D7B3B11D7A58"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 18.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEB978A8A02E9EC0F63",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEB978A8C3B7C736F78",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "D8773A8BB3ECD43B541A7E8562B4DA97"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEB978A8E1E94374F79",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "5CD10F64768119A65DC9619758FE2D28"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEA9B9EC05B5867171E",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9B9ED14AD3BB972B",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "4A8D6C96DE5A38742CF7FF84C0B31BBE"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 6.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9B9ED3D487AD972B",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "F6052AF6D0B50AAA2CF5852676E7064E"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 6.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEC8CE98489907DC9A9",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EEC8CE98B58984C29C1",
+                        "start": "2021-10-22T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "E8DE1E5A01323B449C7AC28615D8268F"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 35
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEBACCABFBB8E6C5E57",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEBAF862833F7289861",
+                            "start": "2021-05-24T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "EC4467210A010B056719FAB076B3CF03"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEBAF8637998D3A7876",
+                            "start": "2021-05-24T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "8A9A759403FE80934684172FEB054129"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDC8AD253E9F3104283",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EDC8AD2572724F0C287",
+                        "start": "2021-10-11T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "E16FE4D927ED364F57556C469D69463D"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 55
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "005056922A991ED68CE670818CF68146",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EEBAD9AAF2EB0B2DDC0",
+                        "start": "2021-05-14T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "48CEF29836F6651C2F5C9C910730140D"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 0
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEBA4C68A57E5DE514F",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEBA4C6913ED38F5156",
+                            "start": "2021-03-31T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "6B599E1CE6939D865052A2779828ACF5"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 12
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEBA4C694AC110A9168",
+                            "start": "2021-03-31T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "F6D4F27C33D0AC26A2EA4D5F1842F8DB"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 12
+                                }
+                            ]
+                        },
+                        {
+                            "id": "000D3A0407EB1EDE91E9FC7C5142AC59",
+                            "start": "2023-08-30T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "6B599E1CE6939D865052A2779828ACF5"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 17.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "000D3A0407EB1EDE91E9FF235B7AAC59",
+                            "start": "2023-08-30T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "F6D4F27C33D0AC26A2EA4D5F1842F8DB"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 22.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEBAD9ACB26EFA35DE8",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EEBAD9AE224D6965E0D",
+                        "start": "2021-04-01T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "D029C0AD782C32E50FA060AE7909525D"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 8
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEBA4C58587B7438FC6",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEBA4C5EFE322881065",
+                            "start": "2021-03-31T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "82FE6A5CBBF0B9D90E362644A8EAE060"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 4
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EDBAEA929E5E4F1646D",
+                            "start": "2021-05-20T00:00:00",
+                            "end": "2023-08-30T00:00:00",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "94F4B3E082940640CE98DB4A60F20092"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 10
+                                }
+                            ]
+                        },
+                        {
+                            "id": "000D3A0407EB1EDE91E9995449154C57",
+                            "start": "2023-08-30T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "82FE6A5CBBF0B9D90E362644A8EAE060"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 7.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "000D3A0407EB1EDE91E99635F9670C57",
+                            "start": "2023-08-30T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "94F4B3E082940640CE98DB4A60F20092"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 6.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEB978A9BFE565B8F82",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEB978A9FC4C77B2F85",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "0C88F0AD0037623B28C9DB84EF6C332F"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEB978AA0F0F52D4F85",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "2284E8C8F4163808D0A9F0A104BD5778"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDBADEEEEF92CF0D8EC",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EDBB68DB3E940400D0B",
+                            "start": "2021-06-29T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "DF32DF45732128986D303D1EC14A9148"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EDBAE941973DDBA9D0E",
+                            "start": "2021-05-19T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "6DC740D86C9006B677704964FD4AB88A"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEA9B9D89450110D585",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9B9D8CBB94795588",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "B53D02B3C3F2536CF94E57D48BB5B849"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 13.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9B9D8FF5D41CF58A",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "2CB15EE0FFEEA41ADD5F9100EE4B9952"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 13.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDBB688EE68FDD50576",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EDBB688F7F9A928858F",
+                        "start": "2021-06-28T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "0790951C9B8C20D7BE29A55BC65C44C4"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 10
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEB978ABDB628364FC4",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEB978ABF8F45C4AFC4",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "B7BE0FBA618FC97E1B9C1643E312F472"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEB978AC0A853DBCFC4",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "BB61C3C9F3AA104797D14F8A82E92ACD"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEB99ADEA59D8D75EFE",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EEB99ADEC860330FF00",
+                        "start": "1900-01-01T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "B24A5A0E6D539F42C582B79D9E47AEBF"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 2
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEA9B9D26353E7414FD",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9B9D72A0C1671567",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "0251B261E4E76258375E80C6FEA019CF"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 59.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9B9D749A476AB568",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "F64D58CDE67C3B0DD77268B332037E3E"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 59.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDB96FF3FDBA0E2DD66",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EDB96FF4791B3E2FD69",
+                            "start": "2021-01-21T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "52EC3F1EA7D4618861078AA83339DD73"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EDB96FF4A20BB3B9D6C",
+                            "start": "2021-01-21T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "6451EB2E99076AB02DA4D40177093462"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEA9B9F2EBD1C2457A5",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9B9F33A3AF07D7A8",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "0B752EB19920D9EF940C1917C81BFCF6"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 69.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9B9F36B953FA37A8",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "096A2C645D31EC2530DBFF9280F2AA89"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 69.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEBA4C5E8EC2907105C",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEBA4C60D23C0D5D099",
+                            "start": "2021-03-31T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "48C7EF4E28158AD4FE0BDF41ADB1B67D"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 8
+                                }
+                            ]
+                        },
+                        {
+                            "id": "000D3A0407EB1EDE91E924F8E21B6C55",
+                            "start": "2023-08-30T00:00:00",
+                            "end": "2025-09-16T00:00:00",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "6D9A1C4C875E5718ADF505083AD16B8C"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 8
+                                }
+                            ]
+                        },
+                        {
+                            "id": "000D3A0407EB1FD0A4C89C7719B60DD5",
+                            "start": "2025-09-16T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "6D9A1C4C875E5718ADF505083AD16B8C"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 20
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEBA4C607776B08B083",
+                            "start": "2021-03-31T00:00:00",
+                            "end": "2023-08-30T00:00:00",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "6D9A1C4C875E5718ADF505083AD16B8C"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 8
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDB86D7EB52DE271198",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EDB86D7EDB6DFCD719B",
+                        "start": "1900-01-01T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "6A43A22F96244893180473ADE11057CE"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 12
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEA9D8CC1F228A4DF8C",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9D8CC4A89D5C9F9B",
+                            "start": "2015-04-01T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "06B4E502BB80C6A8BF9017209D027821"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 30.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9D8CE0A1A778FFBA",
+                            "start": "2015-04-01T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "F85BC26985A17A614815EF283683E01C"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 30.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEA9B9DB6403EEA95B5",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9B9DBB4E795E15B9",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "8627B2B16FCE3FE16E73E57FC49746F6"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 4.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9B9DBD68BF6A15BA",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "BC91125D57EDEE4133F74A62F7E5B745"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 4.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDC88D8A6CBCD03C789",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EDC88D8A9F2ED64678C",
+                            "start": "2021-10-01T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "01FF8EEE4C1260DC29E73C39E4930D7E"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 9
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EDC88D8ACCD95EB2790",
+                            "start": "2021-10-01T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "0B82DF36544616527602CEEC6BC78110"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 9
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEA99AB62C2EB320659",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA99AB6DEBE7FDE65F",
+                            "start": "2000-03-13T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "6F1FF5F39998A42FA1A880044C2D8333"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 10.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA99AB705F5862465F",
+                            "start": "2000-03-13T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "D715F1DEC8F4D435AD2A01D92639F9B1"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 10.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEB978AA837667E8FA0",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEB978AA9810412EFA0",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "9C2F2F4813336456FDC07F83E40229A9"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEB978AAA9E299C4FA0",
+                            "start": "2021-01-22T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "2F2B5FCB681699CBE7DA804E68009696"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDB9994C4624E68D9B4",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EDB9994C854C26F99CA",
+                        "start": "1900-01-01T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "18AB957ECC0317AD52C62B0EFAFF6444"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 1
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEA9B9DD1818B9915D5",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9B9DD9C4B649D5DD",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "5F9D4D65AF5594AA71B5B49406E41AD5"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 15.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9B9DD7B08DE555DD",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "2020-03-25T00:00:00",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "013DD9C6B87B3B14A2D45FE97DEA9C6E"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 15.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9BEED7C3C05C05F0",
+                            "start": "2020-03-26T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "013DD9C6B87B3B14A2D45FE97DEA9C6E"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 5.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDB86D79E2E7DD27129",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EDB86D7B0459370F14C",
+                        "start": "1900-01-01T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "568E51B7C1BEAB1106CB8FC7EB3822CD"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 2.5
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EDB86D7EFACA41AD1A9",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EDB86D7F1EE100771AC",
+                        "start": "1900-01-01T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "A3D92DB78D41EE3EE92AF9EE86541700"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 16
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEA99AC97B86BB607F7",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA99AC9BDDE1E24809",
+                            "start": "2000-03-13T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "FEC8CB7486BEE3E3FCD77D456BCE5895"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 10.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA99AC9CF1ACC1480C",
+                            "start": "2000-03-13T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "EEE8EA61FCAFC9FD771A9708F9F053D7"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 10.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEA9B9E8E63F00E56D2",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9B9E9665EDC956E6",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "6ABE916AF21862291F8A763303AD41E9"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 15.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9B9E996B0421D6E6",
+                            "start": "2020-03-23T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "F01A0BB32160446F97AD03AC3026442D"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 15.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDCACA17D14296A47FE",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EDCACA19202184AA80F",
+                        "start": "2022-03-31T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "0DE2A111221026AA8F75DD97C817190C"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 0
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "0050569276821EEA9D8CE28BCE285FBE",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EEA9D8CE550D2E3BFBE",
+                            "start": "2010-04-01T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "77A61316F09314D04FFC68B674E05FBE"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 120
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EEA9D8CE6B11ED11FBF",
+                            "start": "2010-04-01T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "0177DE0FCED71624CE52A6700F92841F"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 120
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EDA9C8A5A0027B88C56",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "0050569276821EDA9C8A610734FBEC5A",
+                            "start": "2000-03-27T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "5861515F940FD072489FA6CA025CD35F"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 30.99
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0050569276821EDA9C8A62E6E8510C5D",
+                            "start": "2000-03-27T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "F3EE4A33FA53C8AF3D7202A2075DEB66"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 30.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "0050569276821EEA9B9F568EAA80D7CD",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": "0050569276821EEA9B9F60CD14F9B7E4",
+                        "start": "2020-03-23T00:00:00",
+                        "end": "9999-12-31T23:59:59",
+                        "column": [
+                            {
+                                "name": "price.key",
+                                "string": "06F85F0DF8D0D2442D3197D03AD3CF83"
+                            },
+                            {
+                                "name": "currency",
+                                "currency": "USD"
+                            },
+                            {
+                                "name": "amount",
+                                "number": 10
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "000D3A0407EB1FD0A3E3A6E913F104B7",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "000D3A0407EB1FD0A3E3ABF6F143E4B7",
+                            "start": "2025-09-11T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "25AF5459F69AB942B40932E33287328A"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 90
+                                }
+                            ]
+                        },
+                        {
+                            "id": "000D3A0407EB1FD0A3E3AF51B47064B7",
+                            "start": "2025-09-11T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "8FC8E377E3614F31C79CC0F72827AD07"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 90
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "TestMappingTableClassWS",
+                    "mappingTableClassId": "TestMappingTableClassWSV1",
+                    "owner": "DTE01"
+                },
+                {
+                    "id": "TesappingTableWSV1_TstProxy",
+                    "mappingTableClassId": "TestMappingTableClassWSV1_TestProxy",
+                    "owner": "DTE01"
+                },
+                {
+                    "id": "000D3A0407EB1FD0A4C85B289B804DCE",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "000D3A0407EB1FD0A4C861BE72DFEDCF",
+                            "start": "2025-09-15T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "8817DD5B14EDE6E6524232D1656324AC"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 10
+                                }
+                            ]
+                        },
+                        {
+                            "id": "000D3A0407EB1FD0A4C864E94804EDCF",
+                            "start": "2025-09-15T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "15D9AE0B633B03BC22CD10063372BA33"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 20
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "000D3A0407EB1FD0A4E166C8435B9025",
+                    "mappingTableClassId": "Price Table",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": "000D3A0407EB1FD0A4E170431BFB7026",
+                            "start": "2025-09-16T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "3F27773DAFBC97CA1A97CDFB67C9E1C4"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 100
+                                }
+                            ]
+                        },
+                        {
+                            "id": "000D3A0407EB1FD0A4E172D140BBF026",
+                            "start": "2025-09-16T00:00:00",
+                            "end": "9999-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "price.key",
+                                    "string": "12B71F2FA6A3AD5C68D5521C19DB9F78"
+                                },
+                                {
+                                    "name": "currency",
+                                    "currency": "USD"
+                                },
+                                {
+                                    "name": "amount",
+                                    "number": 90
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "MT_MIGP_NTE_TABLE_V1",
+                    "mappingTableClassId": "MTC_MIGP_NTE_TABLE_V1",
+                    "owner": "DTE01"
+                },
+                {
+                    "id": "MIGP_LCVP-CP_MIGP_FLEX_REC-20251107032740.8138840",
+                    "mappingTableClassId": "MTC_MIGP_NTE_TABLE_V1",
+                    "owner": "DTE01",
+                    "additionalInfo": [
+                        {
+                            "name": "CRM_DESCRIPTION",
+                            "description": "Description in SAP CRM",
+                            "string": ""
+                        },
+                        {
+                            "name": "CRM_OBJECT_SPECIFIC_USAGE",
+                            "description": "Object specific usage in SAP CRM",
+                            "string": "YES"
+                        }
+                    ]
+                },
+                {
+                    "id": "MT_MIGP_REC_PRICE",
+                    "mappingTableClassId": "MTC_MIGP_REC_PRICE",
+                    "owner": "DTE01",
+                    "row": {
+                        "id": 1,
+                        "start": "2025-11-01T00:00:00",
+                        "end": "2028-01-31T00:00:00",
+                        "column": [
+                            {
+                                "name": "PriceType",
+                                "string": "REC"
+                            },
+                            {
+                                "name": "LotNumber",
+                                "string": 1
+                            },
+                            {
+                                "name": "RECPrice",
+                                "number": 0.0245
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "MT_MIGP_RENEWABLE_MASS_FIXED",
+                    "mappingTableClassId": "MTC_MIGP_RENEWABLE_MASS_FIXED",
+                    "owner": "DTE01"
+                },
+                {
+                    "id": "MT_MIGP_LCVP_NTE",
+                    "mappingTableClassId": "MTC_MIGP_LCVP_NTE",
+                    "owner": "DTE01"
+                },
+                {
+                    "id": "TEST_MIGP_COMM_SUP-CP_MIGP_FLEX_REC-20251203130334.8012680",
+                    "mappingTableClassId": "MTC_MIGP_LCVP_NTE",
+                    "owner": "DTE01",
+                    "additionalInfo": [
+                        {
+                            "name": "CRM_DESCRIPTION",
+                            "description": "Description in SAP CRM",
+                            "string": ""
+                        },
+                        {
+                            "name": "CRM_OBJECT_SPECIFIC_USAGE",
+                            "description": "Object specific usage in SAP CRM",
+                            "string": "YES"
+                        }
+                    ]
+                },
+                {
+                    "id": "MT_MIGP_RENEWABLE_MASS",
+                    "mappingTableClassId": "MTC_MIGP_RENEWABLE_MASS",
+                    "owner": "DTE01"
+                },
+                {
+                    "id": "120004884-MTC_MIGP_RENEWABLE_MASS-12082025",
+                    "mappingTableClassId": "MTC_MIGP_RENEWABLE_MASS",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": 1,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 20
+                                }
+                            ]
+                        },
+                        {
+                            "id": 1765998585286,
+                            "start": "2025-07-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 10
+                                }
+                            ]
+                        },
+                        {
+                            "id": 1765998591234,
+                            "start": "2025-09-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P3"
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 30
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "MT_MIGP_LCOE_PRICE",
+                    "mappingTableClassId": "MTC_MIGP_LCOE_PRICE",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": 1767666824004,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2027-01-01T11:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_002"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NONCONTRACTED"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.04339
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 1767669416486,
+                            "start": "2026-01-01T23:59:59",
+                            "end": "2026-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.05445
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 1,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2027-01-01T11:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_001"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NONCONTRACTED"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.05339
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 3,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "Contracted"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.05439
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 4,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2025-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.05439
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 5,
+                            "start": "2025-05-30T23:59:59",
+                            "end": "2025-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.05445
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 6,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P3"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "Contracted"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.06044
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 7,
+                            "start": "2026-01-01T00:00:00",
+                            "end": "2026-05-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.05543
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 8,
+                            "start": "2025-11-21T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "Contracted"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.05439
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 11,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2027-12-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_002"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NONCONTRACTED"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.05338
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 12,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2027-12-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_001"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NONCONTRACTED"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.05438
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 2,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2026-12-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_001"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "CONTRACTED"
+                                },
+                                {
+                                    "name": "LCOEPrice",
+                                    "number": 0.06449
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "MT_MIGP_ENERGY_PRICE",
+                    "mappingTableClassId": "MTC_MIGP_ENERGY_PRICE",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": 1,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "Contracted"
+                                },
+                                {
+                                    "name": "EnergyCreditPrice",
+                                    "number": 0.03026
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 3,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "Contracted"
+                                },
+                                {
+                                    "name": "EnergyCreditPrice",
+                                    "number": 0.03126
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 4,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "EnergyCreditPrice",
+                                    "number": 0.03143
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 7,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2027-12-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_001"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NONCONTRACTED"
+                                },
+                                {
+                                    "name": "EnergyCreditPrice",
+                                    "number": 0.03126
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 8,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2027-12-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_002"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NONCONTRACTED"
+                                },
+                                {
+                                    "name": "EnergyCreditPrice",
+                                    "number": 0.03264
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 9,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2025-12-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_002"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "CONTRACTED"
+                                },
+                                {
+                                    "name": "EnergyCreditPrice",
+                                    "number": 0.03123
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 1767667036728,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2027-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_001"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "CONTRACTED"
+                                },
+                                {
+                                    "name": "EnergyCreditPrice",
+                                    "number": 0.03143
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 5,
+                            "start": "2025-12-15T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P3"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "Contracted"
+                                },
+                                {
+                                    "name": "EnergyCreditPrice",
+                                    "number": 0.04026
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 2,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "EnergyCreditPrice",
+                                    "number": 0.03026
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "MT_MIGP_CAPACITY_PRICE",
+                    "mappingTableClassId": "MTC_MIGP_CAPACITY_PRICE",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": 1,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "Contracted"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.00926
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 2,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2025-12-14T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.00926
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": 12142025
+                                }
+                            ]
+                        },
+                        {
+                            "id": 3,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "Contracted"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.00936
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 4,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2025-12-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.00942
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 5,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P3"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.06044
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 6,
+                            "start": "2025-12-15T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P3"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "Contracted"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.01042
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 7,
+                            "start": "2026-01-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NonContracted"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.01144
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 8,
+                            "start": "2026-01-01T00:00:00",
+                            "end": "2026-12-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_001"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NONCONTRACTED"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.00943
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 9,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2027-12-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_002"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "CONTRACTED"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.0936
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 1767667112593,
+                            "start": "2025-12-15T00:00:00",
+                            "end": "2027-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_002"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "NONCONTRACTED"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.01042
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        },
+                        {
+                            "id": 19,
+                            "start": "2025-01-01T00:00:00",
+                            "end": "2027-12-31T00:00:00",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "PORT_001"
+                                },
+                                {
+                                    "name": "CustomerType",
+                                    "string": "CONTRACTED"
+                                },
+                                {
+                                    "name": "CapacityCreditPrice",
+                                    "number": 0.0926
+                                },
+                                {
+                                    "name": "PriceEndDate",
+                                    "string": "N/A"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "12000012-MT_MIGP_LCVP_NTE-121320205",
+                    "mappingTableClassId": "MTC_MIGP_LCVP_NTE",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": 1,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 1
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 20
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.034
+                                }
+                            ]
+                        },
+                        {
+                            "id": 2,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 2
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 25
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.032
+                                }
+                            ]
+                        },
+                        {
+                            "id": 3,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 3
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 30
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.025
+                                }
+                            ]
+                        },
+                        {
+                            "id": 4,
+                            "start": "2025-08-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 1
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 10
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.042
+                                }
+                            ]
+                        },
+                        {
+                            "id": 5,
+                            "start": "2025-09-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 2
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 5
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.045
+                                }
+                            ]
+                        },
+                        {
+                            "id": 6,
+                            "start": "2025-11-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P3"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 1
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 10
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "12000013-MT_MIGP_LCVP_NTE-12142025",
+                    "mappingTableClassId": "MTC_MIGP_LCVP_NTE",
+                    "owner": "DTE01",
+                    "row": [
+                        {
+                            "id": 1,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 1
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 10
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.045
+                                }
+                            ]
+                        },
+                        {
+                            "id": 2,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 2
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 15
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.04
+                                }
+                            ]
+                        },
+                        {
+                            "id": 3,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P1"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 3
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 20
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.035
+                                }
+                            ]
+                        },
+                        {
+                            "id": 4,
+                            "start": "2025-07-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 1
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 10
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.045
+                                }
+                            ]
+                        },
+                        {
+                            "id": 5,
+                            "start": "2025-06-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P2"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 2
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 30
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0.025
+                                }
+                            ]
+                        },
+                        {
+                            "id": 6,
+                            "start": "2025-09-01T00:00:00",
+                            "end": "2026-05-31T23:59:59",
+                            "column": [
+                                {
+                                    "name": "PortfolioID",
+                                    "string": "P3"
+                                },
+                                {
+                                    "name": "LineNumber",
+                                    "string": 1
+                                },
+                                {
+                                    "name": "PercentOfSubscription",
+                                    "number": 10
+                                },
+                                {
+                                    "name": "NTEPrice",
+                                    "number": 0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

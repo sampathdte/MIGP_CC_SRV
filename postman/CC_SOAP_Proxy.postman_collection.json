@@ -1,0 +1,118 @@
+{
+  "info": {
+    "name": "CC SOAP Proxy (CAP) - Postman",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "ContractFind",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/cc/ContractFind",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "cc",
+            "ContractFind"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"subscriberAccountIds\": [\n    \"12000012\"\n  ],\n  \"operationalStatus\": \"active\"\n}"
+        }
+      }
+    },
+    {
+      "name": "MappingTableFindByIds",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/cc/MappingTableFindByIds",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "cc",
+            "MappingTableFindByIds"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mappingTableIds\": [\n    \"MT_SUBSCRIBER_MAPPING_TABLE\"\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "MappingTableFindByClass",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/cc/MappingTableFindByClass",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "cc",
+            "MappingTableFindByClass"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mappingTableClassId\": \"MTC_MIGP_LCOE_PRICE\"\n}"
+        }
+      }
+    },
+    {
+      "name": "CustomerDataExport",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/cc/CustomerDataExport",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "cc",
+            "CustomerDataExport"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"customerIds\": [\n    \"1000001\",\n    \"1000002\"\n  ]\n}"
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:4004"
+    }
+  ]
+}
