@@ -10,6 +10,7 @@ modules:
       memory: 256M
     properties:
       DESTINATION: CC_N2Q
+      SOAP_SRV_TIMEOUT_MS: 60000
     requires:
       - name: destination-cc
       - name: connectivity-cc
