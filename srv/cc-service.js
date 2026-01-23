@@ -12,8 +12,10 @@ const xmlParser = new XMLParser({
   trimValues: true
 });
 
-const SOAP_TIMEOUT_MS = 30000;
-const TIMEOUT_MESSAGE = 'TIMEOUT within 30 seconds exceeded';
+const SOAP_TIMEOUT_MS = Number(process.env.SOAP_SRV_TIMEOUT_MS);
+console.log(SOAP_TIMEOUT_MS, "Timeout");
+
+const TIMEOUT_MESSAGE = 'TIMEOUT within 60 seconds exceeded';
 const SOAP_ERROR_PREFIX = 'SAP CC SOAP Service respond';
 
 function isTimeoutError(err) {
