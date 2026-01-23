@@ -1,0 +1,25 @@
+ID: cc-soap-odata-proxy
+_schema-version: "3.2"
+version: 1.0.0
+
+modules:
+  - name: cc-soap-proxy
+    type: nodejs
+    path: .
+    parameters:
+      memory: 256M
+    properties:
+      DESTINATION: CC_N2Q
+      SOAP_SRV_TIMEOUT_MS: 60000
+    requires:
+      - name: destination-cc
+      - name: connectivity-cc
+      - name: xsuaa-cc
+
+resources:
+  - name: destination-cc
+    type: org.cloudfoundry.existing-service
+  - name: connectivity-cc
+    type: org.cloudfoundry.existing-service
+  - name: xsuaa-cc
+    type: org.cloudfoundry.existing-service

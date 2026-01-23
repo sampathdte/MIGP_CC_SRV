@@ -1,0 +1,48 @@
+# Cloud Foundry ignore file
+# Files and directories to exclude from deployment
+
+# Dependencies (will be installed by CF)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Development files
+.vscode/
+.idea/
+*.log
+*.swp
+*.swo
+*~
+
+# Test files
+test/
+*.test.js
+*.spec.js
+
+# Documentation
+*.md
+!README.md
+POSTMAN_TESTING_GUIDE.md
+
+# Postman collections (optional - remove if you want to include)
+postman/
+
+# Local config files (should not be deployed)
+config/local-config.json
+
+# Git files
+.git/
+.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.zip
+
+# Environment files
+.env
+.env.local
