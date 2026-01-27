@@ -13,7 +13,7 @@
     },
     "timeoutsMs": {
       "connect": 10000,
-      "request": 300000
+      "request": 60000
     }
   }
 }
