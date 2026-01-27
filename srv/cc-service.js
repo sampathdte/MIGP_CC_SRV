@@ -17,6 +17,7 @@ console.log(SOAP_TIMEOUT_MS, "Timeout");
 
 const TIMEOUT_MESSAGE = 'TIMEOUT within 60 seconds exceeded';
 const SOAP_ERROR_PREFIX = 'SAP CC SOAP Service respond';
+const CONTRACT_FIND_BATCH_SIZE = 100;
 
 function isTimeoutError(err) {
   return err?.code === 'ECONNABORTED' || /timeout/i.test(err?.message || '');
@@ -59,10 +60,69 @@ function logSoapError(err) {
   console.log(`${SOAP_ERROR_PREFIX}:`, err?.message || 'Unknown error');
 }
 
+function chunkArray(values, size) {
+  if (!Array.isArray(values) || size <= 0) return [];
+  const chunks = [];
+  for (let i = 0; i < values.length; i += size) {
+    chunks.push(values.slice(i, i + size));
+  }
+  return chunks;
+}
+
+function buildNumericRangeIds(minValue, maxValue) {
+  const start = Number(minValue);
+  const end = Number(maxValue);
+  if (!Number.isFinite(start) || !Number.isFinite(end)) return [];
+  const step = start <= end ? 1 : -1;
+  const ids = [];
+  for (let i = start; step > 0 ? i <= end : i >= end; i += step) {
+    ids.push(String(i));
+  }
+  return ids;
+}
+
 module.exports = cds.service.impl(async function (srv) {
 
   srv.on('healthCheck', async(req)=>{
     return 'Hello World';
+  });
+
+  srv.on('getSchema', async (req) => {
+    try {
+      const destinationName = process.env.DESTINATION;
+      const url = req.data.url;
+      
+      if (!url) {
+        req.reject(400, 'url parameter is required.');
+      }
+
+      // Get the on-premise soap destination details
+      const destination = await getDestination(destinationName);
+      console.log(destination, "destination");
+      
+      // Construct the WSDL URL
+      // const wsdlUrl = `/${url}?WSDL`;
+      const schemaUrl = `/${url}?xsd=core/core_schema.xsd`;
+
+      // Make GET request to fetch WSDL
+      const response = await executeHttpRequest(destination, {
+        method: "GET",
+        url: schemaUrl
+      });
+      
+      if (response?.status === 200) {
+        // Parse XML response to JSON
+        const wsdlResponse = xmlParser.parse(response?.data);
+        // Return as JSON string
+        return wsdlResponse;
+      } else {
+        req.reject(response?.status || 500, 'Failed to retrieve WSDL');
+      }
+
+    } catch (err) {
+      console.log(err.message, "getWSDL Request Error");
+      req.reject(500, err.message);
+    }
   });
 
   // Handle READ operation for ContractFind entity
@@ -73,39 +133,216 @@ module.exports = cds.service.impl(async function (srv) {
       // Get the on-premise soap destination details
       const destination = await getDestination(destinationName);
 
-      // Extract parameters from query or request data
-      const subscriberAccountIds = req.query?.subscriberAccountIds || req.data?.subscriberAccountIds;
-      const ids = Array.isArray(subscriberAccountIds) 
-        ? subscriberAccountIds.filter(Boolean)
-        : (subscriberAccountIds ? [subscriberAccountIds].filter(Boolean) : []);
-      
-      const operationalStatus = req.query?.operationalStatus || req.data?.operationalStatus;
-      
-      // Construct the soap envelope for "contractProvisioning"
-      const xml = buildChargingContractFindEnvelope({
-        wsse: destination,
-        subscriberAccountIds: ids,
-        operationalStatus: operationalStatus
-      });
+       // Extract from OData $filter (req.query.SELECT.where or req.query.where)
+        const whereClause = req.query?.SELECT?.where || req.query?.where;
 
-      const url = '/contractProvisioning'
+        // Log the structure for debugging
+        if (whereClause) {
+          console.log('whereClause structure:', JSON.stringify(whereClause, null, 2));
+        }
 
-      // Send POST request with SOAP envelope
-      const response = await executeSoapRequest(destination, {
-        method: "POST",
-        url: url,
-        headers: {
-          'Content-Type': 'text/xml; charset=utf-8',
-          'SOAPAction': 'chargingContractFind'
-        },
-        data: xml
-      });
-      logSoapResponse('CP_ChargingContractFind', response);
+      let subscriberAccountId, rootChargingContractId;
 
-      // Parse the response xml to json format
-      const parsedResponse = parseContractFindResponse(response?.data);
-      
-      return parsedResponse;
+      const isFieldRef = (ref, fieldName) => {
+        return Array.isArray(ref) && String(ref[0] || '').trim() === fieldName;
+      };
+
+      // Helper function to extract filter values from CQN where clause
+      const extractFilterValue = (clause, fieldName) => {
+        if (!clause) return undefined;
+
+        // Handle array format: [ { xpr: [...] } ] or [ { ref: [...] }, '=', { val: '...' } ]
+        if (Array.isArray(clause)) {
+          // Check if array contains objects with xpr property
+          for (const item of clause) {
+            if (item && typeof item === 'object' && item.xpr && Array.isArray(item.xpr)) {
+              const result = extractFilterValue(item.xpr, fieldName);
+              if (result !== undefined) return result;
+            }
+            else if (item && typeof item === 'object' && item.ref && Array.isArray(item.ref)) {
+              if (isFieldRef(item.ref, fieldName)) {
+                continue;
+              }
+              const result = extractFilterValue(item.ref, fieldName);
+              if (result !== undefined) return result;
+            }
+          }
+
+          // Handle direct array format: [ { ref: [ 'fieldName' ] }, '=', { val: 'value' } ]
+          if (clause.length === 3) {
+            const fieldRef = clause[0];
+            const operator = clause[1];
+            const valueObj = clause[2];
+
+            if (fieldRef && fieldRef.ref && isFieldRef(fieldRef.ref, fieldName)) {
+              if ((operator === '=' || operator === 'eq' || operator === 'Equal to') && valueObj && valueObj.val !== undefined) {
+                return valueObj.val;
+              }
+            }
+          }
+
+          // Handle nested conditions with 'and' or 'or'
+          if (clause.length === 3 && (clause[1] === 'and' || clause[1] === 'or')) {
+            // Recursively check left and right sides
+            const leftValue = extractFilterValue(clause[0], fieldName);
+            const rightValue = extractFilterValue(clause[2], fieldName);
+            return leftValue || rightValue;
+          }
+
+          return undefined;
+        }
+
+        // Handle xpr (expression) format: { xpr: [ { ref: [ 'fieldName' ] }, '=', { val: 'value' } ] }
+        if (clause.xpr && Array.isArray(clause.xpr)) {
+          return extractFilterValue(clause.xpr, fieldName);
+        }
+
+        return undefined;
+      };
+
+      if (whereClause) {
+          const extractedSubscriberAccountId = extractFilterValue(whereClause, 'subscriberAccountId');
+          const extractedRootChargingContractId = extractFilterValue(whereClause, 'contractId');
+          console.log(extractedSubscriberAccountId, extractedRootChargingContractId, "extractedId");
+        
+        if (extractedSubscriberAccountId) {
+          subscriberAccountId = extractedSubscriberAccountId;
+        }
+        if (extractedRootChargingContractId) {
+          rootChargingContractId = extractedRootChargingContractId;
+        }
+      }
+
+      // Extract min/max values when filter uses >= and <= for the same field
+      const extractRangeValues = (clause, fieldName) => {
+        if (!clause) return {};
+
+        if (clause.xpr && Array.isArray(clause.xpr)) {
+          return extractRangeValues(clause.xpr, fieldName);
+        }
+
+        if (Array.isArray(clause)) {
+          let result = {};
+
+          // Handle nested xpr objects inside array
+          for (const item of clause) {
+            if (item && typeof item === 'object' && item.xpr && Array.isArray(item.xpr)) {
+              const nested = extractRangeValues(item.xpr, fieldName);
+              result = { ...result, ...nested };
+            }
+          }
+
+          // Handle nested conditions with 'and' or 'or'
+          if (clause.length === 3 && (clause[1] === 'and' || clause[1] === 'or')) {
+            const leftRange = extractRangeValues(clause[0], fieldName);
+            const rightRange = extractRangeValues(clause[2], fieldName);
+            return { ...leftRange, ...rightRange };
+          }
+
+          // Handle flat sequences like: ref, '>=', val, 'and', ref, '<=', val
+          for (let i = 0; i < clause.length - 2; i += 1) {
+            const fieldRef = clause[i];
+            const operator = clause[i + 1];
+            const valueObj = clause[i + 2];
+
+            if (fieldRef && fieldRef.ref && isFieldRef(fieldRef.ref, fieldName)) {
+              if (valueObj && valueObj.val !== undefined) {
+                if (operator === '>=' || operator === 'ge' || operator === 'Greater than or equal to') {
+                  result.minValue = valueObj.val;
+                }
+                if (operator === '<=' || operator === 'le' || operator === 'Less than or equal to') {
+                  result.maxValue = valueObj.val;
+                }
+              }
+            }
+          }
+
+          return result;
+        }
+
+        return {};
+      };
+
+      const rangeValues = extractRangeValues(whereClause, 'subscriberAccountId');
+      const minSubscriberAccountId = rangeValues?.minValue;
+      const maxSubscriberAccountId = rangeValues?.maxValue;
+
+      if (minSubscriberAccountId !== undefined || maxSubscriberAccountId !== undefined) {
+        console.log(minSubscriberAccountId, maxSubscriberAccountId, "subscriberAccountId range");
+      }
+
+      if (!subscriberAccountId && minSubscriberAccountId !== undefined && maxSubscriberAccountId !== undefined) {
+        if (String(minSubscriberAccountId) === String(maxSubscriberAccountId)) {
+          subscriberAccountId = minSubscriberAccountId;
+        }
+      }
+
+      const hasRange =
+        !subscriberAccountId &&
+        !rootChargingContractId &&
+        minSubscriberAccountId !== undefined &&
+        maxSubscriberAccountId !== undefined;
+
+      const allContracts = [];
+      let batches = [];
+
+      if (hasRange) {
+        const rangeIds = buildNumericRangeIds(minSubscriberAccountId, maxSubscriberAccountId);
+        batches = chunkArray(rangeIds, CONTRACT_FIND_BATCH_SIZE);
+      } else if (subscriberAccountId) {
+        batches = [[subscriberAccountId]];
+      } else {
+        batches = [[]];
+      }
+
+      if (hasRange && batches.length === 0) {
+        // Fallback to single request with min/max when range is not numeric.
+        const xml = buildChargingContractFindEnvelope({
+          wsse: destination,
+          subscriberAccountIds: [],
+          rootChargingContractId,
+          minSubscriberAccountId,
+          maxSubscriberAccountId
+        });
+
+        const response = await executeSoapRequest(destination, {
+          method: "POST",
+          url: '/contractProvisioning',
+          headers: {
+            'Content-Type': 'text/xml; charset=utf-8',
+            'SOAPAction': 'chargingContractFind'
+          },
+          data: xml
+        });
+        logSoapResponse('CP_ChargingContractFind', response);
+        return parseContractFindResponse(response?.data);
+      }
+
+      for (const batchIds of batches) {
+        const xml = buildChargingContractFindEnvelope({
+          wsse: destination,
+          subscriberAccountIds: batchIds,
+          rootChargingContractId
+        });
+
+        const response = await executeSoapRequest(destination, {
+          method: "POST",
+          url: '/contractProvisioning',
+          headers: {
+            'Content-Type': 'text/xml; charset=utf-8',
+            'SOAPAction': 'chargingContractFind'
+          },
+          data: xml
+        });
+        logSoapResponse('CP_ChargingContractFind', response);
+
+        const parsedResponse = parseContractFindResponse(response?.data);
+        if (Array.isArray(parsedResponse)) {
+          allContracts.push(...parsedResponse);
+        }
+      }
+
+      return allContracts;
     }catch(err){
       logSoapError(err);
       if (isTimeoutError(err)) {

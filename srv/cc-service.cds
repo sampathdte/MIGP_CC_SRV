@@ -3,7 +3,7 @@ namespace cc.proxy;
 service CCProxyService @(path: '/cc') {
   function healthCheck() returns String;
 
-  action getWSDL(url: String) returns String;
+  action getSchema(url: String) returns String;
 
   entity CP_ChargingContractFind {
     key contractId            : String;

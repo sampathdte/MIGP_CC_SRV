@@ -1,7 +1,8 @@
 const { create } = require('xmlbuilder2');
 const { buildWsseHeader } = require('./wsse');
 
-function buildChargingContractFindEnvelope({ wsse, subscriberAccountIds, operationalStatus }) {
+function buildChargingContractFindEnvelope({ wsse, subscriberAccountIds, rootChargingContractId, minSubscriberAccountId, maxSubscriberAccountId }) {
+  
   const root = create({ version: '1.0' })
     .ele('soapenv:Envelope', {
       'xmlns:soapenv': 'http://schemas.xmlsoap.org/soap/envelope/',
@@ -15,14 +16,32 @@ function buildChargingContractFindEnvelope({ wsse, subscriberAccountIds, operati
   const request = body.ele('sch:chargingContractFindRequest');
   const filter = request.ele('chargingContractSearchFilter');
   
-  if(!subscriberAccountIds.length) return root.end({ prettyPrint: true });
+  if(!subscriberAccountIds.length && !minSubscriberAccountId && !maxSubscriberAccountId && !rootChargingContractId) return root.end({ prettyPrint: true });
 
+  if(rootChargingContractId){
+    const rootChargingContractIdEl = filter.ele('rootChargingContractId');
+    const enumEl = rootChargingContractIdEl.ele('enumeration');
+    enumEl.ele('value').txt(String(rootChargingContractId)).up();
+    return root.end({ prettyPrint: true });
+  }
+  
   const subscriberIdEl = filter.ele('subscriberAccountId');
-  const enumEl = subscriberIdEl.ele('enumeration');
-
-  subscriberAccountIds.forEach(v => enumEl.ele('value').txt(String(v)).up());
-
-  if (operationalStatus) filter.ele('operationalStatus').txt(String(operationalStatus)).up();
+  
+  if(minSubscriberAccountId && maxSubscriberAccountId){
+    const enumEl = subscriberIdEl.ele('enumeration');
+    
+    let i = Number(minSubscriberAccountId);
+    const maxValue = Number(maxSubscriberAccountId);
+    while (Number.isFinite(i) && Number.isFinite(maxValue) && i <= maxValue){
+      enumEl.ele('value').txt(String(i)).up();
+      i++;
+    }
+  }else if(subscriberAccountIds[0].includes('*')){
+    subscriberIdEl.ele('pattern').txt(String(subscriberAccountIds[0])).up();
+  }else{
+    const enumEl = subscriberIdEl.ele('enumeration');
+    subscriberAccountIds.forEach(v => enumEl.ele('value').txt(String(v)).up());
+  }
 
   return root.end({ prettyPrint: true });
 }
