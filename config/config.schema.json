@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CC SOAP Proxy Config",
+  "type": "object",
+  "required": [
+    "soap"
+  ],
+  "properties": {
+    "soap": {
+      "type": "object",
+      "required": [
+        "endpoints",
+        "wsse"
+      ],
+      "properties": {
+        "endpoints": {
+          "type": "object",
+          "required": [
+            "contractProvisioning",
+            "catalog"
+          ],
+          "properties": {
+            "contractProvisioning": {
+              "type": "string"
+            },
+            "catalog": {
+              "type": "string"
+            },
+            "customerDataExport": {
+              "type": "string"
+            }
+          }
+        },
+        "wsse": {
+          "type": "object",
+          "required": [
+            "username",
+            "password"
+          ],
+          "properties": {
+            "username": {
+              "type": "string"
+            },
+            "password": {
+              "type": "string"
+            },
+            "passwordType": {
+              "type": "string",
+              "enum": [
+                "PasswordText"
+              ],
+              "default": "PasswordText"
+            },
+            "includeCreated": {
+              "type": "boolean",
+              "default": false
+            }
+          }
+        },
+        "timeoutsMs": {
+          "type": "object",
+          "properties": {
+            "connect": {
+              "type": "integer",
+              "default": 10000
+            },
+            "request": {
+              "type": "integer",
+              "default": 60000
+            }
+          }
+        }
+      }
+    }
+  }
+}

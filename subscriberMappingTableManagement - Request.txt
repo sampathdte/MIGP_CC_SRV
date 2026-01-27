@@ -1,0 +1,18 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sch="http://schema.subscribermappingtablemanagement.ws.highdeal.com/">
+   <soapenv:Header>
+      <wsse:Security soapenv:mustUnderstand="1" xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
+         <wsse:UsernameToken wsu:Id="UsernameToken-78EBBCA0606CCCFCAB17671155989371">
+            <wsse:Username>DSCOMMCC23</wsse:Username>
+            <wsse:Password Type="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-username-token-profile-1.0#PasswordText">MiGpdteCC12#</wsse:Password>
+            <wsse:Nonce EncodingType="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-soap-message-security-1.0#Base64Binary">0EfJ9JLOfZfvAK7BI9RoKA==</wsse:Nonce>
+            </wsse:UsernameToken>
+      </wsse:Security>
+   </soapenv:Header>
+   <soapenv:Body>
+      <sch:mappingTableFindRequest>
+         <mappingTableSearchFilter>
+                      
+         </mappingTableSearchFilter>
+      </sch:mappingTableFindRequest>
+   </soapenv:Body>
+</soapenv:Envelope>

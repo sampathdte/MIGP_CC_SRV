@@ -1,0 +1,19 @@
+{
+  "soap": {
+    "endpoints": {
+      "contractProvisioning": "https://<YOUR_CC_HOST>/contractProvisioning",
+      "catalog": "https://<YOUR_CC_HOST>/catalog",
+      "customerDataExport": "https://<YOUR_CC_HOST>/customerDataExport"
+    },
+    "wsse": {
+      "username": "<FROM_BTP_DESTINATION_OR_SECRET>",
+      "password": "<FROM_BTP_DESTINATION_OR_SECRET>",
+      "passwordType": "PasswordText",
+      "includeCreated": false
+    },
+    "timeoutsMs": {
+      "connect": 10000,
+      "request": 300000
+    }
+  }
+}

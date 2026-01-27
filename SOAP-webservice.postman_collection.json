@@ -1,0 +1,244 @@
+{
+	"info": {
+		"_postman_id": "1d8e3cd6-f019-4ce2-bc9a-7cf328347854",
+		"name": "SOAP-webservice",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "26363727"
+	},
+	"item": [
+		{
+			"name": "Customer Data Export Import",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://cc-soap-proxy.cfapps.us20.hana.ondemand.com/cc/CDEICustomerDataExport?$filter=subscriberAccountId eq  '1100802149'",
+					"protocol": "https",
+					"host": [
+						"cc-soap-proxy",
+						"cfapps",
+						"us20",
+						"hana",
+						"ondemand",
+						"com"
+					],
+					"path": [
+						"cc",
+						"CDEICustomerDataExport"
+					],
+					"query": [
+						{
+							"key": "$filter",
+							"value": "subscriberAccountId eq  '1100802149'"
+						},
+						{
+							"key": "$filter",
+							"value": "chargingContractId eq '00000000003500004790'",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Charging Contract Find",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {}
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "text/xml",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"url": {
+					"raw": "https://cc-soap-proxy.cfapps.us20.hana.ondemand.com/cc/CP_ChargingContractFind",
+					"protocol": "https",
+					"host": [
+						"cc-soap-proxy",
+						"cfapps",
+						"us20",
+						"hana",
+						"ondemand",
+						"com"
+					],
+					"path": [
+						"cc",
+						"CP_ChargingContractFind"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Catalog_MappingTableFind",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {}
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "text/xml",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"url": {
+					"raw": "https://cc-soap-proxy.cfapps.us20.hana.ondemand.com/cc/Catalog_MappingTableFind",
+					"protocol": "https",
+					"host": [
+						"cc-soap-proxy",
+						"cfapps",
+						"us20",
+						"hana",
+						"ondemand",
+						"com"
+					],
+					"path": [
+						"cc",
+						"Catalog_MappingTableFind"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Catalog_MappingTableFind_Test",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {}
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "text/xml",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"url": {
+					"raw": "https://cc-soap-proxy.cfapps.us20.hana.ondemand.com/cc/Catalog_MappingTableFind_Test",
+					"protocol": "https",
+					"host": [
+						"cc-soap-proxy",
+						"cfapps",
+						"us20",
+						"hana",
+						"ondemand",
+						"com"
+					],
+					"path": [
+						"cc",
+						"Catalog_MappingTableFind_Test"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "subscriberMappingTableManagement",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {}
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "text/xml",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"url": {
+					"raw": "https://cc-soap-proxy.cfapps.us20.hana.ondemand.com/cc/SMTM_MappingTableFind",
+					"protocol": "https",
+					"host": [
+						"cc-soap-proxy",
+						"cfapps",
+						"us20",
+						"hana",
+						"ondemand",
+						"com"
+					],
+					"path": [
+						"cc",
+						"SMTM_MappingTableFind"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Destination Details",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "text/xml",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"url": {
+					"raw": "https://cc-soap-proxy.cfapps.us20.hana.ondemand.com/destinations",
+					"protocol": "https",
+					"host": [
+						"cc-soap-proxy",
+						"cfapps",
+						"us20",
+						"hana",
+						"ondemand",
+						"com"
+					],
+					"path": [
+						"destinations"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get WSDL",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"url\": \"catalog\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://cc-soap-proxy.cfapps.us20.hana.ondemand.com/cc/getWSDL",
+					"protocol": "https",
+					"host": [
+						"cc-soap-proxy",
+						"cfapps",
+						"us20",
+						"hana",
+						"ondemand",
+						"com"
+					],
+					"path": [
+						"cc",
+						"getWSDL"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
