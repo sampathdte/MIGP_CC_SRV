@@ -1,4 +1,4 @@
----
+<!-- ---
 applications:
   - name: cc-soap-proxy
     memory: 256M
@@ -11,4 +11,4 @@ applications:
       - connectivity-cc
       - xsuaa-cc
     env:
-      DESTINATION: CC_N2Q
+      DESTINATION: CC_N2Q -->
